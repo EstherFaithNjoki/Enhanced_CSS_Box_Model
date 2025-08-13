@@ -1,0 +1,97 @@
+/* Reset box-sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f8ff; /* light blue background for entire page */
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #4CAF50; /* dark green */
+    color: white;
+    padding: 20px;
+    border: 3px solid #333;
+    margin-bottom: 20px;
+}
+
+/* Intro section */
+.intro {
+    background-color: #fff8dc; /* light yellow */
+    padding: 15px;
+    border: 2px solid #ccc;
+    margin-bottom: 20px;
+}
+
+/* Card container */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+    background-color: #add8e6; /* light blue */
+    padding: 15px;
+    border: 2px dashed #333;
+    margin: 10px;
+    width: calc(50% - 20px);
+    border-radius: 5px; /* rounded corners */
+}
+
+/* Button section */
+.button-section {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff7f50; /* coral color */
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333; /* dark gray */
+    color: white;
+    border-top: 3px solid #4CAF50;
+    margin-top: 20px;
+}
+/* Card hover effect */
+.card:hover {
+    background-color: #e1fa87; /* yellow */
+    transform: scale(1.05);    /* slightly enlarge */
+    transition: all 0.3s ease; /* smooth animation */
+    border-color: #000;         /* darken border on hover */
+}
+/* Card hover effect with shadow */
+.card:hover {
+    background-color: #87cefa; /* sky blue */
+    transform: scale(1.05);    /* slightly enlarge */
+    border-color: #000;         /* darken border */
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3); /* shadow effect */
+    transition: all 0.3s ease; /* smooth animation */
+}
+
+
+/* Button hover effect */
+button:hover {
+    background-color: #ff4500; /* bright orange */
+    transform: scale(1.1);     /* slightly enlarge button */
+    transition: all 0.3s ease; /* smooth animation */
+}
